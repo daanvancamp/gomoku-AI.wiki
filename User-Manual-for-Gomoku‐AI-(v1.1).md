@@ -1,7 +1,4 @@
 ---
-
-# **User Manual for Gomoku-AI (v1.1)**
-
 ## **Introduction**
 
 Welcome to the user manual for Gomoku-AI. This document is designed to help you understand how to use the program efficiently and provide you with detailed information on its functionalities, installation process, and troubleshooting tips.
