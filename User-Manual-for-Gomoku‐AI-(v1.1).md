@@ -61,7 +61,7 @@ For a detailed list of all changes, refer to the readme file or the commits.
 
 ### **Common Issues**
 - **Issue:** Program crashes on startup.
-  - **Solution:** Ensure all dependencies are installed and that you are using the correct version of Python. The program was tested using Python 3.11 and 3.12. We can't ensure that lower or higher versions will work.
+  - **Solution:** Ensure that all dependencies listed in the requirements file are installed and that you are using the correct version of Python. The program was tested using Python 3.11 and 3.12. We can't ensure that lower or higher versions will work.
   
 - **Issue:** Incorrect output data.
   - **Solution:** Double-check input format.
