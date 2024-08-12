@@ -14,7 +14,6 @@ Welcome to the user manual for Gomoku-AI. This document is designed to help you 
 5. Changelog
 6. Troubleshooting
 7. FAQs
-8. Contact and Support
 
 ## **1. System Requirements**
 
@@ -69,6 +68,7 @@ For a detailed list of all changes, refer to the readme file or the commits.
   
 - **Issue:** Incorrect output data.
   - **Solution:** Double-check input format.
+**Please report the bug if you can't find a solution to your problem here.**````
 
 ### **Log Files**
 - Logs can be found in the `logs/` directory and provide detailed information for diagnosing issues.
