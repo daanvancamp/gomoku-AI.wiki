@@ -80,8 +80,3 @@ For a detailed list of all changes, refer to the readme file or the commits.
   
 - **Q:** Can I use this program on a remote server?
   - **A:** Yes, ensure the server meets the system requirements.
-
-
----
-
-This is a general structure, and you might want to add or adjust sections based on the specific needs of your program. Let me know if you would like more details or specific sections added!
